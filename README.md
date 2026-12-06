@@ -2,7 +2,7 @@
 
 **Student:** NGOUADJIO Jospin
 
-**Google Colab:** COLAB_LINK
+**Google Colab:** https://colab.research.google.com/drive/178SmFNP-eoPl7w1_ovQjsvVnsHyYTKSQ
 
 ## Goal
 
