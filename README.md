@@ -6,27 +6,29 @@
 
 ## Goal
 
-Classify flower photos into 5 categories with a Random Forest, find the best parameters with GridSearchCV, and compare the result with an SVM.
+Classify images into 5 categories with a Random Forest, find the best parameters with GridSearchCV, and compare the result with an SVM.
 
 ## Dataset
 
-**TF Flowers** is a public dataset from TensorFlow. It has 3,670 JPG photos of different sizes in 5 classes:
+The dataset is `images.zip`, included in this repo. It is a subset of the public **Caltech-101** dataset: 309 JPG images of different sizes in 5 classes:
 
-- daisy
-- dandelion
-- roses
-- sunflowers
-- tulips
+| Class | Images |
+|---|---|
+| dalmatian | 67 |
+| dollar_bill | 51 |
+| pizza | 52 |
+| soccer_ball | 54 |
+| sunflower | 85 |
 
-The notebook downloads it automatically, so no upload is needed.
+The notebook downloads and unzips it automatically.
 
 ## Steps in the notebook
 
 1. **Preprocessing:**
    - load the image files and convert them to RGB;
-   - resize them to 32x32;
+   - resize them to 64x64;
    - normalize the pixels to [0, 1];
-   - flatten them (3,072 features);
+   - flatten them (12,288 features);
    - split the data into 80% train and 20% test, with stratification.
 2. **Random Forest:**
    - run GridSearchCV with 3-fold cross-validation on `n_estimators`, `max_depth`, `min_samples_split` and `min_samples_leaf`;
@@ -38,7 +40,7 @@ The notebook downloads it automatically, so no upload is needed.
 
 ## How to run
 
-Open the notebook in Google Colab and select **Runtime > Run all**. A CPU runtime is enough, and the full run takes about 20 minutes.
+Open the notebook in Google Colab and select **Runtime > Run all**. A CPU runtime is enough, and the full run takes a few minutes.
 
 ## Libraries
 
@@ -46,5 +48,4 @@ Open the notebook in Google Colab and select **Runtime > Run all**. A CPU runtim
 - matplotlib
 - seaborn
 - Pillow
-- tensorflow (only to download the data)
 - scikit-learn
